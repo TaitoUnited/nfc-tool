@@ -130,12 +130,6 @@ The iOS app needs Xcode and xcodegen. This builds it for the simulator:
 
 In the simulator, the `-demo` launch argument plays the taps on a pretend tag.
 
-## Start with Claude Code
-
-```text
-clone github.com/TaitoUnited/nfc-tool into ~/Projects/nfc-tool, read its CLAUDE.md, build the android and ios apps and run the unit tests, then tell me how to try them on my phone
-```
-
 ## Privacy
 
 The app collects nothing and has no network access: [PRIVACY.md](PRIVACY.md), in English and
